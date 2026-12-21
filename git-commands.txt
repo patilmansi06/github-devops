@@ -23,3 +23,10 @@
    98  git restore testing.py
    99  git status
   100  history
+
+   106  git remote add origin https://github.com/patilmansi06/github-devops.git
+  107  git remote -v
+  108  git remote set-url origin https://github.com/patilmansi06/github-devops.git
+  109  clear
+  110  git remote -v
+  111  git push origin master
