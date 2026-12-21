@@ -1,0 +1,25 @@
+76  git status
+   77  clear
+   78  git status
+   79  clear
+   80  git add testing.py
+   81  git status
+   82  git rm --cached testing.py
+   83  git status
+   84  git add.
+   85  git add .
+   86  git status
+   87  git commit -m "added testing.py by mansi"
+   88    git config --global user.email "patil.m@somaiya.edu"
+   89    git config --global user.name "Mansi Patil"
+   90  git status
+   91  git commit -m "added testing.py by mansi"
+   92  git status
+   93  clear
+   94  rm testing.py
+   95  ls
+   96  clear
+   97  git status
+   98  git restore testing.py
+   99  git status
+  100  history
